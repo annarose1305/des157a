@@ -190,6 +190,7 @@ div{
     font-size:64px;
     font-weight: 400;
     font-family: "Cherry Bomb One";
+    margin:50px 0;
 }
 
 #score p{
@@ -197,6 +198,7 @@ div{
 }
 
 .score_title{
+    margin:20px 0;
     color:#4E5775;
 }
 
@@ -208,7 +210,7 @@ nav ul{
     display:flex;
     flex-direction: row;
     gap:20px;
-    margin:20px;
+    margin:20px 20px 0;
     justify-content: space-between;
     list-style: none;
     text-decoration: none;
