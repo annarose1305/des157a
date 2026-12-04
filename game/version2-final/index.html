@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game of Pig</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
+
+    <!-- google fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Coiny&display=swap" rel="stylesheet">
+
+    <link href="styles.css" rel="stylesheet"> 
+    <script src="script.js" defer></script>
+
+
+</head>
+
+<body>
+
+    <audio preload="auto">
+    <source src="audio/diceRoll.mp3">
+    </audio>
+
+    <audio id="piano" loop>
+    <source src="audio/piano.mp3">
+    </audio>
+
+    <nav>
+        <ul>
+            <li><button id="play">Music</button></li>
+            <li><a href="#" class="open">Instructions</a></li>  
+        </ul>
+    </nav>
+
+    
+
+    <section id="overlay" class="hidden">
+        <article>
+            <h2>Instructions</h2>
+            <p class="instruct">Roll the dice or pass the round. If a player rolls a 1, their turn is over and switches to the other. If a player rolls two 1s, then the score gets zeroed out. The first player to get the target score or higher wins!</p>
+            <button class="close">close</button>
+        </article>
+    </section>
+
+    <h1>Game of Pig</h1>
+
+    <section class="layout">
+        <div class="card1">
+            <div class="top1">
+                <img src="images/sun.png" class="icon" alt="image of sun and cloud">
+                <h2 class="player1">Player 1</h2>
+            </div>
+
+            <div class="bottom1">
+                <p class="score_title">Score:</p>
+                <p class="score_amt" id = "score1">0</p>
+            </div>
+        </div>
+
+        <div class="info">
+        
+            <div id="game"></div>
+            <div id="actions"></div>
+            <div id="score"></div>
+
+             <div id="gamecontrol">
+            </div>
+        </div>
+
+        <div class="card2">
+            <div class="top2">
+                <img src="images/moon.png" class="icon" alt="image of sun and cloud">
+                <h2 class="player2">Player 2</h2>
+            </div>
+
+            <div class="bottom2">
+                <p class="score_title">Score:</p>
+                <p class="score_amt" id="score2">0</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="overlay1">
+        <article>
+
+            <h1>Game of Pig</h1>
+            <form id ="myForm">
+                <div>
+                <label for="player1">Player 1 name</label>
+                <input type="text" id="player1">
+                </div>
+
+                <div>
+                <label for="player2">Player 2 name</label>
+                <input type="text" id="player2">
+                </div>
+
+                <div>
+                <label for="target">Target score</label>
+                <input type="number" id="target">
+                </div>
+
+                <button id="startgame">Start</button>
+
+                <!-- <input type="submit" value="Submit" class="open"> -->
+            </form>
+
+        </article>
+    </section>
+
+    <footer>
+        <a href="sources.html">Sources</a>
+    </footer>
+    
+
+</body>
+
+</html>
